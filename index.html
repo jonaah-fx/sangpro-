@@ -1,0 +1,82 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SANGPRO | Deriv Market Analysis</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07111f;color:white;font-family:Arial,sans-serif}
+header{background:#101f35;padding:22px;text-align:center;border-bottom:2px solid #168cff}
+header h1{color:#168cff;margin:0;font-size:32px}
+header p{color:#b9c9dc}
+nav{display:flex;justify-content:center;gap:10px;padding:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;background:#142b47;padding:11px 16px;border-radius:7px}
+main{padding:18px;max-width:1000px;margin:auto}
+.card{background:#102139;padding:20px;border-radius:12px;margin-bottom:18px;border:1px solid #203d5c}
+h2{color:#42a5ff}
+button{background:#168cff;color:white;border:0;padding:12px 18px;border-radius:7px;font-weight:bold}
+select{padding:12px;background:#142b47;color:white;border:1px solid #168cff;border-radius:7px}
+footer{text-align:center;padding:25px;color:#91a5bd}
+</style>
+</head>
+<body>
+<header>
+<h1>SANGPRO</h1>
+<p>Professional Deriv Market Analysis Platform</p>
+</header>
+
+<nav>
+<a href="#dashboard">Dashboard</a>
+<a href="#markets">Markets</a>
+<a href="#analysis">AI Analysis</a>
+<a href="#about">About</a>
+</nav>
+
+<main>
+<section class="card" id="dashboard">
+<h2>Market Dashboard</h2>
+<p>Welcome to SANGPRO.</p>
+<p>Advanced market monitoring and analysis.</p>
+<div id="status">Market feed: Not connected</div>
+</section>
+
+<section class="card" id="markets">
+<h2>Select Market</h2>
+<select id="market">
+<option>Volatility 10 Index</option>
+<option>Volatility 25 Index</option>
+<option>Volatility 50 Index</option>
+<option>Volatility 75 Index</option>
+<option>Volatility 100 Index</option>
+</select>
+</section>
+
+<section class="card" id="analysis">
+<h2>AI Market Analysis</h2>
+<p>Analysis tools for market observation.</p>
+<button onclick="analyze()">Run Analysis</button>
+<div id="result" style="margin-top:20px">Waiting for analysis...</div>
+</section>
+
+<section class="card" id="about">
+<h2>About SANGPRO</h2>
+<p>SANGPRO is an independent Deriv market analysis project.</p>
+<p>Analysis only. No automated trading or account access.</p>
+</section>
+</main>
+
+<footer>
+© 2026 SANGPRO | Independent Market Analysis
+</footer>
+
+<script>
+function analyze(){
+let market=document.getElementById('market').value;
+document.getElementById('result').innerHTML=
+"Selected market: "+market+
+"<br><br>Connect a verified market data feed to enable live analysis.";
+}
+</script>
+</body>
+</html>
